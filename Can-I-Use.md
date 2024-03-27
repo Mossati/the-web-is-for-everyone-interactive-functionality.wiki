@@ -37,5 +37,7 @@ Wordt in veel browsers partial supported.
 
 ![image](https://github.com/Mossati/the-web-is-for-everyone-interactive-functionality/assets/47789542/1b7b4b8a-456e-4f54-a82e-97a8eb4f1be4)
 
+## Display-p3
 
+![image](https://github.com/Mossati/the-web-is-for-everyone-interactive-functionality/assets/47789542/379e89f5-eaeb-4bf0-ad93-d1092a8bd121)
 
